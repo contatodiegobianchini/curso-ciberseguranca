@@ -1,0 +1,10 @@
+msfadmin
+admin
+root
+user
+ftp
+service
+postgres
+sys
+klog
+daemon

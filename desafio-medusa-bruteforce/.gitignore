@@ -1,0 +1,10 @@
+# Capturas temporárias / sensíveis
+*.pcap
+*.cap
+*.tmp
+.DS_Store
+
+# Resultados de ataques (evite subir credenciais reais)
+loot/
+*.restore
+hashes.txt
